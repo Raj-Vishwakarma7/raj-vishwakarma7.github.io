@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Raj Vishwakarma | Data, AI &amp; Automation Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Raj Vishwakarma, an application support engineer working with banking data and moving into data analytics, AI and automation. Shows skills in SQL, Excel, Power BI, Tableau, Python and n8n, work experience, education and projects in progress. Clean one-page developer or analyst portfolio with a dark and light theme.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f5f8f7; --surface:#ffffff; --text:#0e1f1b; --muted:#53655f; --line:#d9e4e0;
+  --accent:#0f9d74; --accent-ink:#ffffff; --warm:#d98a0b; --chip:#e6f4ef;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#06100e; --surface:#0d1b18; --text:#eaf5f1; --muted:#9db3ab; --line:#1d3530;
+    --accent:#34d399; --accent-ink:#04120d; --warm:#fbbf24; --chip:#12302a;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#06100e; --surface:#0d1b18; --text:#eaf5f1; --muted:#9db3ab; --line:#1d3530;
+  --accent:#34d399; --accent-ink:#04120d; --warm:#fbbf24; --chip:#12302a;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Montserrat,Inter,system-ui,sans-serif;line-height:1.2;margin:0}
+nav{display:flex;gap:6px 22px;flex-wrap:wrap;justify-content:flex-end;align-items:center;padding:20px 0}
+nav .logo{font:800 18px Montserrat,sans-serif;color:var(--text);text-decoration:none}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{color:var(--muted);text-decoration:none;font-weight:500;font-size:14px}
+nav .links a:hover{color:var(--accent)}
+.hero{padding:56px 0 40px;display:grid;gap:28px;grid-template-columns:1fr}
+.kicker{color:var(--accent);font:600 13px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.hero h1{font-size:clamp(44px,10vw,88px);font-weight:800;margin-top:10px;letter-spacing:-.02em;line-height:1.05}
+.tagline{font:800 clamp(20px,3.4vw,32px)/1.25 Montserrat,sans-serif;margin:16px 0 0}
+.tagline span{color:var(--accent)}
+.hero h1 span{color:var(--accent)}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:660px;margin:18px 0 0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px;border:2px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--accent-ink)}
+.btn.s{color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:8px 0 12px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{display:block;font:800 28px Montserrat,sans-serif;color:var(--accent)}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:46px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(24px,3.4vw,32px);font-weight:800;margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 26px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{font-size:17px;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:var(--chip);color:var(--text);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:500}
+.tag{display:inline-block;font:600 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--warm);border:1px solid var(--warm);border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:16px}
+.job h3{font-size:19px}
+.tag.done{color:var(--accent);border-color:var(--accent)}
+.meta{color:var(--muted);font-size:14px;margin:4px 0 12px}
+.job ul{margin:0;padding-left:20px;color:var(--muted)}
+.job li{margin-bottom:6px}
+.note{background:var(--chip);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--muted);margin-top:18px}
+.quote{font:800 clamp(20px,3vw,28px)/1.3 Montserrat,sans-serif;text-align:center;padding:10px 0}
+.quote span{color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+.job .stats{margin:0 0 18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <div class="kicker">Automation · AI · Data</div>
+      <h1>Raj <span>Vishwakarma</span></h1>
+      <p class="tagline">I turn banking data into <span>clear answers.</span></p>
+      <p class="lead">Application Support Engineer working with cheque processing data for 150+ bank clients. I use SQL and Excel every day, and I’m moving into Data Analytics, AI and Automation.</p>
+      <div class="cta">
+        <a class="btn p" href="#projects">See my projects</a>
+        <a class="btn s" href="https://github.com/" rel="noopener">GitHub</a>
+        <a class="btn s" href="https://www.linkedin.com/in/raj-vishwakarma23/" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="sub">What I do and where I’m heading.</p>
+    <p>At Kores (India) Ltd, I monitor automated inward and outward cheque processing and use SQL to trace records through each stage, find the root cause when something gets stuck, and fix it. I reconcile daily volumes in Excel and prepare monthly billing from SQL data.</p>
+    <p>Before that, I worked in B2B inside sales, which taught me to understand what a client needs and explain technical things in plain language. I’m now building projects in automation, Power BI and Python to move into a Data Analyst or Automation role.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub">What I use, and how far along I am.</p>
+    <div class="grid">
+      <div class="card"><h3>Automation</h3><p>Currently learning and building</p><div class="chips"><span class="chip">N8N Automation</span><span class="chip">Workflow Design</span></div></div>
+      <div class="card"><h3>Data &amp; Analysis</h3><p>Used at work and in practice</p><div class="chips"><span class="chip">SQL</span><span class="chip">Advanced Excel</span><span class="chip">Data Validation</span><span class="chip">Root Cause Analysis</span><span class="chip">Reporting</span></div></div>
+      <div class="card"><h3>Programming</h3><p>Intermediate</p><div class="chips"><span class="chip">Python</span></div></div>
+      <div class="card"><h3>Visualization</h3><p>Practised on sample datasets</p><div class="chips"><span class="chip">Power BI</span><span class="chip">Tableau</span></div></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <p class="sub">Work history, newest first.</p>
+    <div class="job">
+      <h3>Application Support Engineer (Banking &amp; Data Operations)</h3>
+      <div class="meta">Kores (India) Ltd · Feb 2026 – Present</div>
+      <div class="stats">
+        <div class="stat"><b>150+</b><span>bank clients supported</span></div>
+        <div class="stat"><b>2–3K</b><span>cheque records monitored daily</span></div>
+        <div class="stat"><b>60K+</b><span>records in monthly billing</span></div>
+      </div>
+      <ul>
+        <li>Monitor automated inward and outward cheque processing for 150+ bank clients, about 2,000–3,000 records a day, and restore processing quickly when something fails.</li>
+        <li>Use SQL to trace records through each processing stage and find the root cause of stuck or failed items.</li>
+        <li>Validate and reconcile daily cheque volumes in Excel against the database.</li>
+        <li>Generate monthly billing reports from SQL and Excel covering 60,000+ records across all clients.</li>
+        <li>Troubleshoot data and file-level issues across SFTP servers and applications, working directly with client technical teams.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Inside Sales Representative</h3>
+      <div class="meta">Shivaami Cloud Services · B2B sales</div>
+      <ul>
+        <li>Called businesses using Microsoft 365, Zoho and other email platforms and explained the advantages of Google Workspace.</li>
+        <li>Asked questions to understand each customer’s needs and matched them with the right solution.</li>
+        <li>Arranged product demos with the technical team and followed up to move prospects forward.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="grid">
+      <div class="card"><h3>MCA (pursuing)</h3><p>Master of Computer Applications</p></div>
+      <div class="card"><h3>BSc-IT</h3><p>Bachelor of Science in Information Technology</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="sub">You can see all my projects, with code and write-ups, on my GitHub. All of them use public or sample data only.</p>
+    <div class="grid">
+      <div class="card"><span class="tag done">Completed</span><h3>Automated Daily Report Workflow</h3><p>An n8n workflow that reads a daily data file, totals the counts, flags low days and emails a summary.</p><div class="chips"><span class="chip">n8n</span><span class="chip">CSV</span><span class="chip">Email</span></div></div>
+      <div class="card"><span class="tag done">Completed</span><h3>Bank Transaction Analysis</h3><p>SQL and Excel analysis of a public transactions dataset to find volume trends and unusual patterns.</p><div class="chips"><span class="chip">SQL</span><span class="chip">Excel</span></div></div>
+      <div class="card"><span class="tag done">Completed</span><h3>Customer Churn Analysis</h3><p>Cleaning and exploring a public churn dataset in Python to see which customers leave.</p><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span></div></div>
+      <div class="card"><span class="tag done">Completed</span><h3>Retail Sales Dashboard</h3><p>A Power BI dashboard with sales trends, top products and regional performance.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span></div></div>
+    </div>
+    <div class="cta" style="margin-top:22px"><a class="btn p" href="https://github.com/" rel="noopener">View all projects on GitHub</a></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="sub">Open to Data Analyst, BI Analyst and Automation roles.</p>
+    <div class="cta" style="margin-top:0">
+      <a class="btn p" href="mailto:rajv147963@gmail.com">rajv147963@gmail.com</a>
+      <a class="btn s" href="https://www.linkedin.com/in/raj-vishwakarma23/" rel="noopener">LinkedIn profile</a>
+      <a class="btn s" href="https://github.com/" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</div>
+<footer><div class="wrap">© Raj Vishwakarma · Navi Mumbai, India · No real client data is shown on this site.</div></footer>
+</body>
+</html>
